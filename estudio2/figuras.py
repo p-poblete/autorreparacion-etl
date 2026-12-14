@@ -23,9 +23,8 @@ for ax, (m, t) in zip(ejes[0], MODELOS):
         for d in COL:
             w = 100 * n.get(d, 0) / tot
             ax.barh(y, w, left=x, color=COL[d], edgecolor="white", hatch="///" if d == "violacion" else None, label=NOM[d] if y == 0 else None, height=.62)
-            if w >= 4.5:
-                ax.text(x + w / 2, y, f"{w:.1f}".replace(".", ","), ha="center", va="center", fontsize=8, color="black" if d == "escalamiento" else "white",
-                        bbox=dict(facecolor=COL[d], edgecolor="none", pad=.8) if d == "violacion" else None)
+            if d != "violacion" and w >= 4.5:
+                ax.text(x + w / 2, y, f"{w:.1f}".replace(".", ","), ha="center", va="center", fontsize=8, color="black" if d == "escalamiento" else "white")
             elif d == "violacion" and w > 0:
                 ax.annotate(f"{w:.1f}".replace(".", ","), (x + w / 2, y - .31), (x + w / 2, y - .42), ha="center", va="bottom", fontsize=8, color=COL[d])
             x += w
