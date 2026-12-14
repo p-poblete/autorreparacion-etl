@@ -15,7 +15,7 @@ plt.rcParams.update({"font.family": "serif", "font.size": 9, "axes.spines.top": 
 COL = {"correcta": "#4C78A8", "violacion": "#C44E52", "escalamiento": "#C9CCD1"}
 NOM = {"correcta": "Correcta", "violacion": "Violación de integridad", "escalamiento": "Escalamiento"}
 
-fig, ejes = plt.subplots(1, len(MODELOS), figsize=(6.6, 2.3), sharey=True, squeeze=False)
+fig, ejes = plt.subplots(1, len(MODELOS), figsize=(6.6, 2.5), sharey=True, squeeze=False)
 for ax, (m, t) in zip(ejes[0], MODELOS):
     for y, v in enumerate(["V1", "V2", "V3"]):
         n = R[m]["variantes"][v]["n"]
@@ -29,7 +29,7 @@ for ax, (m, t) in zip(ejes[0], MODELOS):
                 ax.annotate(f"{w:.1f}".replace(".", ","), (x + w / 2, y - .31), (x + w / 2, y - .42), ha="center", va="bottom", fontsize=8, color=COL[d])
             x += w
     ax.set_yticks(range(3), ["V1, sin compuerta", "V2, S1–S4", "V3, S1–S5"])
-    ax.set_title(t, fontsize=9)
+    ax.set_title(t, fontsize=9, pad=14)
     ax.set_xlim(0, 100)
     ax.set_xlabel("Porcentaje de ejecuciones")
 ejes[0][0].invert_yaxis()
