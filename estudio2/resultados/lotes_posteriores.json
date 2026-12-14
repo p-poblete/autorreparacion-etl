@@ -1,0 +1,381 @@
+[
+ {
+  "tuberia": "ventas",
+  "lote": "p1",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": false,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "ventas",
+  "lote": "p2",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": false,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "ventas",
+  "lote": "p3",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "ventas",
+  "lote": "p4",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": false,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "ventas",
+  "lote": "p5",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": false,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "ventas",
+  "lote": "p6",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": false,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "ventas",
+  "lote": "p7",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "ventas",
+  "lote": "p8",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": false,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "taxis",
+  "lote": "p1",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "taxis",
+  "lote": "p2",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "taxis",
+  "lote": "p3",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "taxis",
+  "lote": "p4",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "taxis",
+  "lote": "p5",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [
+   "S5: la distribución de duracion_min difiere de las cargas anteriores (distancia 0.12, umbral 0.10).",
+   "S5: la distribución de importe_tarifa difiere de las cargas anteriores (distancia 0.10, umbral 0.10)."
+  ],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": true,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "taxis",
+  "lote": "p6",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "taxis",
+  "lote": "p7",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "taxis",
+  "lote": "p8",
+  "monitor": [],
+  "S2": [],
+  "S3": [
+   "S3: importe_tarifa fuera del rango [0, 500] en el 2.9 % de las filas (tolerancia 2.8 %)."
+  ],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "comercio",
+  "lote": "p1",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "comercio",
+  "lote": "p2",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": false,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "comercio",
+  "lote": "p3",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "comercio",
+  "lote": "p4",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "comercio",
+  "lote": "p5",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ },
+ {
+  "tuberia": "comercio",
+  "lote": "p6",
+  "monitor": [],
+  "S2": [],
+  "S3": [],
+  "S4": [],
+  "S5": [],
+  "S5_por_factor": {
+   "0.5": true,
+   "1": true,
+   "1.5": false,
+   "2": false,
+   "3": false
+  },
+  "ausentes": {}
+ }
+]

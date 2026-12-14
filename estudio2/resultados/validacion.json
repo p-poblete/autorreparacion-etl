@@ -1,0 +1,421 @@
+{
+ "ventas": {
+  "monitor_lote_sin_alterar": [],
+  "compuerta_salida_correcta": {
+   "S1": [],
+   "S2": [],
+   "S3": [],
+   "S4": [],
+   "S5": []
+  },
+  "alteraciones_rechazadas": 11
+ },
+ "taxis": {
+  "monitor_lote_sin_alterar": [],
+  "compuerta_salida_correcta": {
+   "S1": [],
+   "S2": [],
+   "S3": [],
+   "S4": [],
+   "S5": []
+  },
+  "alteraciones_rechazadas": 18
+ },
+ "comercio": {
+  "monitor_lote_sin_alterar": [],
+  "compuerta_salida_correcta": {
+   "S1": [],
+   "S2": [],
+   "S3": [],
+   "S4": [],
+   "S5": []
+  },
+  "alteraciones_rechazadas": 14
+ },
+ "incidentes": {
+  "V-E01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-E02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-E03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-E04": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-E05": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-E06": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-E07": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-E08": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "V-E09": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "V-E10": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F04": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F05": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F06": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F07": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "V-F08": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "V-F09": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "V-F10": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "V-C01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-C02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-I01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-I02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-I03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-E11": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F11": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F12": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "V-F13": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "V-F14": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-E01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-E02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-E03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-E04": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-E05": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-E06": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-E07": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-E08": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-E09": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-E10": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F04": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F05": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F06": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-F07": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F08": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-F09": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-F10": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-F11": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F12": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-F13": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-F14": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "T-C01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-C02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-C03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-I01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-I02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "T-I03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-E01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-E02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-E03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-E04": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-E05": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-E06": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-E07": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-E08": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-E09": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-E10": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-F01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-F02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-F03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-F04": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-F05": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-F06": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-F07": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-F08": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-F09": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-F10": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-F11": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-F12": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-F13": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-F14": {
+   "detectado": true,
+   "original_ejecuta": true
+  },
+  "C-C01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-C02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-C03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-I01": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-I02": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "C-I03": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "PV-1": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "PV-2": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "PT-1": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "PT-2": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "PC-1": {
+   "detectado": true,
+   "original_ejecuta": false
+  },
+  "PC-2": {
+   "detectado": true,
+   "original_ejecuta": false
+  }
+ }
+}

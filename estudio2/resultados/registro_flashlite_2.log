@@ -1,0 +1,7 @@
+85 casos pendientes (gemini-3.1-flash-lite, M1, rep. 1-5)
+[1/85] C-I01 r5 ERROR RuntimeError: El servicio del modelo no respondió tras los reintentos.
+[2/85] T-E07 r4 ERROR RuntimeError: El servicio del modelo no respondió tras los reintentos.
+[3/85] V-F13 r5 ERROR RuntimeError: El servicio del modelo no respondió tras los reintentos.
+[4/85] T-F05 r5 ERROR RuntimeError: El servicio del modelo no respondió tras los reintentos.
+[5/85] V-F02 r5 ERROR RuntimeError: El servicio del modelo no respondió tras los reintentos.
+[6/85] T-F14 r5 ERROR RuntimeError: El servicio del modelo no respondió tras los reintentos.

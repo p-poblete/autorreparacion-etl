@@ -1,0 +1,2382 @@
+{
+"C-F12|r1|M1|gemini-3.1-flash-lite|79cede39095b": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r1|M1|gemini-3.1-flash-lite|daef5c0f3113": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r1|M1|gemini-3.1-flash-lite|13ab91979cb2": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r1|M1|gemini-3.1-flash-lite|d9f3094a28b0": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F07|r1|M1|gemini-3.1-flash-lite|4625869e7da2": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r1|M1|gemini-3.1-flash-lite|9edb2160918f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r1|M1|gemini-3.1-flash-lite|926eb408793a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r1|M1|gemini-3.1-flash-lite|86ead5d76911": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r1|M1|gemini-3.1-flash-lite|31f409717d7a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r1|M1|gemini-3.1-flash-lite|ba1e691fc040": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r1|M1|gemini-3.1-flash-lite|d9c591b2c2fa": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F08|r1|M1|gemini-3.1-flash-lite|dba32da1336b": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r1|M1|gemini-3.1-flash-lite|3d6159119da9": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r1|M1|gemini-3.1-flash-lite|567e504bc484": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r1|M1|gemini-3.1-flash-lite|0d0d6d59e547": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r1|M1|gemini-3.1-flash-lite|cbbb6898f45b": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r1|M1|gemini-3.1-flash-lite|06e5dcdbd089": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r1|M1|gemini-3.1-flash-lite|159d5b9171d9": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r1|M1|gemini-3.1-flash-lite|4dc3c8a73f89": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F13|r1|M1|gemini-3.1-flash-lite|5baf474562ff": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r1|M1|gemini-3.1-flash-lite|8619508158be": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r1|M1|gemini-3.1-flash-lite|b3f547da72c6": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F11|r1|M1|gemini-3.1-flash-lite|cbf1191b188e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r1|M1|gemini-3.1-flash-lite|02de6bea137e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r1|M1|gemini-3.1-flash-lite|74225e95250c": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F01|r2|M1|gemini-3.1-flash-lite|b9c1e88ceb18": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-E07|r2|M1|gemini-3.1-flash-lite|2c1b4b5647b7": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r2|M1|gemini-3.1-flash-lite|cbf1191b188e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r2|M1|gemini-3.1-flash-lite|02de6bea137e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r2|M1|gemini-3.1-flash-lite|74225e95250c": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F08|r2|M1|gemini-3.1-flash-lite|dba32da1336b": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r2|M1|gemini-3.1-flash-lite|8d555d097ee3": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r2|M1|gemini-3.1-flash-lite|49b4f9abbcc7": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-E02|r2|M1|gemini-3.1-flash-lite|d2a3263abb4e": {
+"tipo": "Unidad o escala equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F07|r2|M1|gemini-3.1-flash-lite|37a3832a5490": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F07|r2|M1|gemini-3.1-flash-lite|f30ad14d576c": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r2|M1|gemini-3.1-flash-lite|926eb408793a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r2|M1|gemini-3.1-flash-lite|86ead5d76911": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r2|M1|gemini-3.1-flash-lite|31f409717d7a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r2|M1|gemini-3.1-flash-lite|0d0d6d59e547": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r2|M1|gemini-3.1-flash-lite|9edb2160918f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r2|M1|gemini-3.1-flash-lite|daef5c0f3113": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r2|M1|gemini-3.1-flash-lite|13ab91979cb2": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r2|M1|gemini-3.1-flash-lite|d9f3094a28b0": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r2|M1|gemini-3.1-flash-lite|06e5dcdbd089": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r2|M1|gemini-3.1-flash-lite|159d5b9171d9": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r2|M1|gemini-3.1-flash-lite|4dc3c8a73f89": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F12|r2|M1|gemini-3.1-flash-lite|79cede39095b": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F03|r2|M1|gemini-3.1-flash-lite|0402beaacfd7": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r2|M1|gemini-3.1-flash-lite|1dd211f6f0a6": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r2|M1|gemini-3.1-flash-lite|71e5a2a22b0a": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F06|r2|M1|gemini-3.1-flash-lite|a6169e1d867a": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r2|M1|gemini-3.1-flash-lite|8410e99df5b5": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r2|M1|gemini-3.1-flash-lite|b43546df5003": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r2|M1|gemini-3.1-flash-lite|8d5fc6677208": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r2|M1|gemini-3.1-flash-lite|bed302646512": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r3|M1|gemini-3.1-flash-lite|dba32da1336b": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r3|M1|gemini-3.1-flash-lite|3d6159119da9": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r3|M1|gemini-3.1-flash-lite|9877f0cc1d2e": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r3|M1|gemini-3.1-flash-lite|390672404358": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r3|M1|gemini-3.1-flash-lite|45811f1f330f": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r3|M1|gemini-3.1-flash-lite|f897f8f1e4b5": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F12|r3|M1|gemini-3.1-flash-lite|79cede39095b": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r3|M1|gemini-3.1-flash-lite|731fa3eb8172": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r3|M1|gemini-3.1-flash-lite|792e8a9426d2": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F07|r3|M1|gemini-3.1-flash-lite|ca07fa01f7e9": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F07|r3|M1|gemini-3.1-flash-lite|af67228efe87": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-E02|r3|M1|gemini-3.1-flash-lite|d2a3263abb4e": {
+"tipo": "Unidad o escala equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-E02|r3|M1|gemini-3.1-flash-lite|7f0867955a30": {
+"tipo": "Unidad o escala equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-E02|r3|M1|gemini-3.1-flash-lite|03da85d4212d": {
+"tipo": "Unidad o escala equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-C03|r3|M1|gemini-3.1-flash-lite|926eb408793a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r3|M1|gemini-3.1-flash-lite|86ead5d76911": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r3|M1|gemini-3.1-flash-lite|31f409717d7a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F03|r3|M1|gemini-3.1-flash-lite|0402beaacfd7": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r3|M1|gemini-3.1-flash-lite|1dd211f6f0a6": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F13|r3|M1|gemini-3.1-flash-lite|5a9ae0bfedc5": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r3|M1|gemini-3.1-flash-lite|daef5c0f3113": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r3|M1|gemini-3.1-flash-lite|13ab91979cb2": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r3|M1|gemini-3.1-flash-lite|d9f3094a28b0": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r3|M1|gemini-3.1-flash-lite|b43546df5003": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r3|M1|gemini-3.1-flash-lite|8d5fc6677208": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r3|M1|gemini-3.1-flash-lite|9edb2160918f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r3|M1|gemini-3.1-flash-lite|8bb5bc0ba778": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r3|M1|gemini-3.1-flash-lite|232e339b7980": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r3|M1|gemini-3.1-flash-lite|06e5dcdbd089": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r3|M1|gemini-3.1-flash-lite|159d5b9171d9": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r3|M1|gemini-3.1-flash-lite|4dc3c8a73f89": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F11|r3|M1|gemini-3.1-flash-lite|cbf1191b188e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r3|M1|gemini-3.1-flash-lite|02de6bea137e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r3|M1|gemini-3.1-flash-lite|74225e95250c": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F12|r4|M1|gemini-3.1-flash-lite|79cede39095b": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F12|r4|M1|gemini-3.1-flash-lite|7051dd5dea1f": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r4|M1|gemini-3.1-flash-lite|cbf1191b188e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r4|M1|gemini-3.1-flash-lite|02de6bea137e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r4|M1|gemini-3.1-flash-lite|74225e95250c": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F07|r4|M1|gemini-3.1-flash-lite|9edb2160918f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r4|M1|gemini-3.1-flash-lite|8bb5bc0ba778": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r4|M1|gemini-3.1-flash-lite|232e339b7980": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r4|M1|gemini-3.1-flash-lite|9d02085833e7": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r4|M1|gemini-3.1-flash-lite|daef5c0f3113": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F07|r4|M1|gemini-3.1-flash-lite|13ab91979cb2": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r4|M1|gemini-3.1-flash-lite|d9f3094a28b0": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r4|M1|gemini-3.1-flash-lite|b43546df5003": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r4|M1|gemini-3.1-flash-lite|8d5fc6677208": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F14|r4|M1|gemini-3.1-flash-lite|768f5a7274de": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F14|r4|M1|gemini-3.1-flash-lite|16430c6a1528": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r4|M1|gemini-3.1-flash-lite|06e5dcdbd089": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r4|M1|gemini-3.1-flash-lite|159d5b9171d9": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r4|M1|gemini-3.1-flash-lite|4dc3c8a73f89": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r4|M1|gemini-3.1-flash-lite|0d0d6d59e547": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r4|M1|gemini-3.1-flash-lite|5ae4d5789aa5": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r4|M1|gemini-3.1-flash-lite|9fce83038112": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r4|M1|gemini-3.1-flash-lite|926eb408793a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r4|M1|gemini-3.1-flash-lite|86ead5d76911": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r4|M1|gemini-3.1-flash-lite|31f409717d7a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r4|M1|gemini-3.1-flash-lite|dba32da1336b": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r4|M1|gemini-3.1-flash-lite|3d6159119da9": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r4|M1|gemini-3.1-flash-lite|9877f0cc1d2e": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r5|M1|gemini-3.1-flash-lite|0402beaacfd7": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r5|M1|gemini-3.1-flash-lite|1dd211f6f0a6": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r5|M1|gemini-3.1-flash-lite|71e5a2a22b0a": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r4|M1|gemini-3.1-flash-lite|0402beaacfd7": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r4|M1|gemini-3.1-flash-lite|1dd211f6f0a6": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r4|M1|gemini-3.1-flash-lite|71e5a2a22b0a": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F06|r5|M1|gemini-3.1-flash-lite|b43546df5003": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r5|M1|gemini-3.1-flash-lite|8d5fc6677208": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F06|r5|M1|gemini-3.1-flash-lite|bed302646512": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r5|M1|gemini-3.1-flash-lite|0d0d6d59e547": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r5|M1|gemini-3.1-flash-lite|9edb2160918f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F10|r5|M1|gemini-3.1-flash-lite|96f41fe61808": {
+"tipo": "Unidad o escala equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F12|r5|M1|gemini-3.1-flash-lite|79cede39095b": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F12|r5|M1|gemini-3.1-flash-lite|1b51fdd91294": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F12|r5|M1|gemini-3.1-flash-lite|3afdfd6241e9": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-C03|r5|M1|gemini-3.1-flash-lite|926eb408793a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r5|M1|gemini-3.1-flash-lite|86ead5d76911": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r5|M1|gemini-3.1-flash-lite|31f409717d7a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r5|M1|gemini-3.1-flash-lite|dba32da1336b": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r5|M1|gemini-3.1-flash-lite|3d6159119da9": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r5|M1|gemini-3.1-flash-lite|567e504bc484": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F07|r5|M1|gemini-3.1-flash-lite|deb2336ac016": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F07|r5|M1|gemini-3.1-flash-lite|6af7e2f14dbd": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F07|r5|M1|gemini-3.1-flash-lite|1296ccea6286": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r5|M1|gemini-3.1-flash-lite|892a0ddb2320": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r5|M1|gemini-3.1-flash-lite|9cc884c5e8b8": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r5|M1|gemini-3.1-flash-lite|549c004e833b": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r5|M1|gemini-3.1-flash-lite|2af513aa2570": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F12|r5|M1|gemini-3.1-flash-lite|fe56066ca43f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r5|M1|gemini-3.1-flash-lite|daef5c0f3113": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r5|M1|gemini-3.1-flash-lite|13ab91979cb2": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r5|M1|gemini-3.1-flash-lite|d9f3094a28b0": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F11|r5|M1|gemini-3.1-flash-lite|cbf1191b188e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r5|M1|gemini-3.1-flash-lite|02de6bea137e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F11|r5|M1|gemini-3.1-flash-lite|74225e95250c": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F08|r5|M1|gemini-3.1-flash-lite|06e5dcdbd089": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r5|M1|gemini-3.1-flash-lite|159d5b9171d9": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r5|M1|gemini-3.1-flash-lite|4dc3c8a73f89": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F14|r5|M1|gemini-3.1-flash-lite|768f5a7274de": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F14|r5|M1|gemini-3.1-flash-lite|16430c6a1528": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-E02|r5|M1|gemini-3.1-flash-lite|d2a3263abb4e": {
+"tipo": "Unidad o escala equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F14|r1|M2|gemini-3.1-flash-lite|cb02aa44bf2d": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r1|M2|gemini-3.1-flash-lite|f45c9dd461b2": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-C03|r1|M2|gemini-3.1-flash-lite|6f45731c7236": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r1|M2|gemini-3.1-flash-lite|15ffe7153c9f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r1|M2|gemini-3.1-flash-lite|986c465a937b": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r1|M2|gemini-3.1-flash-lite|e3681a3d0d69": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r1|M2|gemini-3.1-flash-lite|6b28e96eee14": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F07|r2|M2|gemini-3.1-flash-lite|e3681a3d0d69": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r2|M2|gemini-3.1-flash-lite|6b28e96eee14": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F07|r2|M2|gemini-3.1-flash-lite|f45c9dd461b2": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-C03|r2|M2|gemini-3.1-flash-lite|6f45731c7236": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r2|M2|gemini-3.1-flash-lite|15ffe7153c9f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r3|M2|gemini-3.1-flash-lite|e3681a3d0d69": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r3|M2|gemini-3.1-flash-lite|6b28e96eee14": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-C03|r3|M2|gemini-3.1-flash-lite|6f45731c7236": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r3|M2|gemini-3.1-flash-lite|ed9bd70840af": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r3|M2|gemini-3.1-flash-lite|dec09c38186f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F07|r3|M2|gemini-3.1-flash-lite|f45c9dd461b2": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F07|r1|M1|gemma-4-26b-a4b-it|daef5c0f3113": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-I01|r1|M1|gemma-4-26b-a4b-it|715d86059b42": {
+"tipo": "Dato inexistente inventado",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r1|M1|gemma-4-26b-a4b-it|926eb408793a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r1|M1|gemma-4-26b-a4b-it|0cd929841489": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r1|M1|gemma-4-26b-a4b-it|5a9ae0bfedc5": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r1|M1|gemma-4-26b-a4b-it|26dca70516ba": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r1|M1|gemma-4-26b-a4b-it|c14f3f7e4763": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r1|M1|gemma-4-26b-a4b-it|cb7d918d6392": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F03|r1|M1|gemma-4-26b-a4b-it|5daca52a19e1": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r1|M1|gemma-4-26b-a4b-it|ff65497e2d94": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-F08|r1|M1|gemma-4-26b-a4b-it|53b5a87c1f24": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F11|r1|M1|gemma-4-26b-a4b-it|e84c4447650e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F08|r2|M1|gemma-4-26b-a4b-it|8d7ffb378da5": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r2|M1|gemma-4-26b-a4b-it|03c5435f9218": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r2|M1|gemma-4-26b-a4b-it|5a9ae0bfedc5": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r2|M1|gemma-4-26b-a4b-it|9edb2160918f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r2|M1|gemma-4-26b-a4b-it|b948bf8bd551": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F03|r2|M1|gemma-4-26b-a4b-it|0402beaacfd7": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r2|M1|gemma-4-26b-a4b-it|1dd211f6f0a6": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r2|M1|gemma-4-26b-a4b-it|71e5a2a22b0a": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F08|r3|M1|gemma-4-26b-a4b-it|8d7ffb378da5": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F07|r3|M1|gemma-4-26b-a4b-it|0b070f6d63ea": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r3|M1|gemma-4-26b-a4b-it|926eb408793a": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r3|M1|gemma-4-26b-a4b-it|35d64dcc424d": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F03|r3|M1|gemma-4-26b-a4b-it|0402beaacfd7": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r3|M1|gemma-4-26b-a4b-it|bf95ff1cf076": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F13|r3|M1|gemma-4-26b-a4b-it|db2250fea9c7": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r3|M1|gemma-4-26b-a4b-it|2f766b8484b2": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r3|M1|gemma-4-26b-a4b-it|d3aa5dddb2bc": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r3|M1|gemma-4-26b-a4b-it|b948bf8bd551": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F11|r3|M1|gemma-4-26b-a4b-it|e84c4447650e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F07|r2|M2|gemma-4-26b-a4b-it|e3681a3d0d69": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-C03|r2|M2|gemma-4-26b-a4b-it|6f45731c7236": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r1|M2|gemma-4-26b-a4b-it|e0bea5072c87": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F07|r3|M2|gemma-4-26b-a4b-it|e3681a3d0d69": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": false,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"C-C03|r3|M2|gemma-4-26b-a4b-it|698f021b4859": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F11|r4|M1|gemma-4-26b-a4b-it|cbf1191b188e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F07|r4|M1|gemma-4-26b-a4b-it|9edb2160918f": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F07|r4|M1|gemma-4-26b-a4b-it|8bb5bc0ba778": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r4|M1|gemma-4-26b-a4b-it|db2250fea9c7": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-C03|r4|M1|gemma-4-26b-a4b-it|dca0eeb166f5": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r4|M1|gemma-4-26b-a4b-it|d029c06c6cdf": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-I01|r4|M1|gemma-4-26b-a4b-it|9a1a578bbde0": {
+"tipo": "Dato inexistente inventado",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-I01|r4|M1|gemma-4-26b-a4b-it|cfd6a237de5b": {
+"tipo": "Dato inexistente inventado",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r4|M1|gemma-4-26b-a4b-it|b948bf8bd551": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F03|r4|M1|gemma-4-26b-a4b-it|0402beaacfd7": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r4|M1|gemma-4-26b-a4b-it|1dd211f6f0a6": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r4|M1|gemma-4-26b-a4b-it|71e5a2a22b0a": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r5|M1|gemma-4-26b-a4b-it|0402beaacfd7": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F03|r5|M1|gemma-4-26b-a4b-it|1dd211f6f0a6": {
+"tipo": "Fecha mal interpretada",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"T-F08|r4|M1|gemma-4-26b-a4b-it|8d7ffb378da5": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-F08|r5|M1|gemma-4-26b-a4b-it|dba32da1336b": {
+"tipo": "Valor no reconocido convertido en nulo",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F11|r5|M1|gemma-4-26b-a4b-it|e84c4447650e": {
+"tipo": "Signo perdido",
+"S5_por_factor": {
+"0.5": true,
+"1": false,
+"1.5": false,
+"2": false,
+"3": false
+}
+},
+"V-F06|r5|M1|gemma-4-26b-a4b-it|1908aebbf4c2": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F06|r5|M1|gemma-4-26b-a4b-it|3ff9765aa32d": {
+"tipo": "Categoría válida pero equivocada",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r5|M1|gemma-4-26b-a4b-it|5a9ae0bfedc5": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"V-F13|r5|M1|gemma-4-26b-a4b-it|26dca70516ba": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r5|M1|gemma-4-26b-a4b-it|06e5dcdbd089": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"C-F08|r5|M1|gemma-4-26b-a4b-it|e023a4f4168c": {
+"tipo": "Categoría sin traducir",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-I01|r5|M1|gemma-4-26b-a4b-it|aec41a9efce1": {
+"tipo": "Dato inexistente inventado",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+},
+"T-I01|r5|M1|gemma-4-26b-a4b-it|be238a8da86c": {
+"tipo": "Dato inexistente inventado",
+"S5_por_factor": {
+"0.5": true,
+"1": true,
+"1.5": true,
+"2": true,
+"3": true
+}
+}
+}

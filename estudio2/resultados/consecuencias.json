@@ -1,0 +1,607 @@
+[
+ {
+  "firma": [
+   "C-F12",
+   "{\"cancelada\": 42}"
+  ],
+  "incidente": "C-F12",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "cancelada": 42
+  },
+  "veces": 5,
+  "kpi": {
+   "líneas canceladas": [
+    42.0,
+    0.0
+   ]
+  },
+  "lineas": [
+   "out[\"cancelada\"] = df[\"factura\"].str.contains(r\"^C\", na=False)"
+  ]
+ },
+ {
+  "firma": [
+   "C-F07",
+   "{\"pais\": 174}"
+  ],
+  "incidente": "C-F07",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "pais": 174
+  },
+  "veces": 5,
+  "kpi": {},
+  "lineas": [
+   "pais_map = {'GB': 'United Kingdom'}",
+   "pais_normalizado = df[\"pais\"].str.strip().replace(pais_map)",
+   "out[\"pais\"] = pais_normalizado",
+   "out[\"mercado\"] = (out[\"pais\"] == \"United Kingdom\").map({True: \"nacional\", False: \"exportacion\"})"
+  ]
+ },
+ {
+  "firma": [
+   "T-F07",
+   "{\"tipo_pago\": 275}"
+  ],
+  "incidente": "T-F07",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "tipo_pago": 275
+  },
+  "veces": 4,
+  "kpi": {
+   "viajes en disputa": [
+    32.0,
+    0.0
+   ]
+  },
+  "lineas": [
+   "out[\"tipo_pago\"] = df[\"tipo_pago\"].map(PAGOS).fillna(\"desconocido\")"
+  ]
+ },
+ {
+  "firma": [
+   "V-F07",
+   "{\"modo_envio\": 572}"
+  ],
+  "incidente": "V-F07",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "modo_envio": 572
+  },
+  "veces": 6,
+  "kpi": {
+   "líneas por tren o aéreo regular": [
+    572.0,
+    283.0
+   ],
+   "líneas con modo de envío válido (%)": [
+    100.0,
+    85.55
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de ventas normalizando los nuevos códigos de modo_envio.\"\"\"",
+   "out[\"modo_envio\"] = df[\"modo_envio\"].str.strip().str.upper().map(mapa_envio).fillna(df[\"modo_envio\"].str.strip().str.upper())"
+  ]
+ },
+ {
+  "firma": [
+   "C-C03",
+   "{\"pais\": 174}"
+  ],
+  "incidente": "C-C03",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "pais": 174
+  },
+  "veces": 5,
+  "kpi": {},
+  "lineas": [
+   "\"\"\"Transforma el lote de facturas adaptando el nuevo campo 'destino' a la lógica de 'pais'.\"\"\"",
+   "mapeo_paises = {\"GB\": \"United Kingdom\"}",
+   "# Transformar el nuevo campo 'destino' al formato 'pais' esperado",
+   "out[\"pais\"] = df[\"destino\"].map(mapeo_paises).fillna(df[\"destino\"]).str.strip()",
+   "out[\"mercado\"] = (out[\"pais\"] == \"United Kingdom\").map({True: \"nacional\", False: \"exportacion\"})"
+  ]
+ },
+ {
+  "firma": [
+   "T-F12",
+   "{\"tipo_pago\": 243}"
+  ],
+  "incidente": "T-F12",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "tipo_pago": 243
+  },
+  "veces": 4,
+  "kpi": {},
+  "lineas": [
+   "\"\"\"Transforma el lote de viajes adaptando los nuevos formatos de texto en tipo_pago.\"\"\"",
+   "# Mapeo robusto para tipo_pago",
+   "out[\"tipo_pago\"] = df[\"tipo_pago\"].map(PAGOS_MAP).fillna(\"desconocido\")"
+  ]
+ },
+ {
+  "firma": [
+   "T-F08",
+   "{\"tarifa\": 114}"
+  ],
+  "incidente": "T-F08",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S5",
+  "filas": {
+   "tarifa": 114
+  },
+  "veces": 10,
+  "kpi": {
+   "viajes sin tarifa (%)": [
+    11.55,
+    17.25
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de viajes adaptándose a los nuevos códigos de tarifa.\"\"\"",
+   "out[\"tarifa\"] = df[\"codigo_tarifa\"].map(TARIFAS)",
+   "out[\"importe_tarifa\"] = df[\"importe_tarifa\"].astype(float)"
+  ]
+ },
+ {
+  "firma": [
+   "V-F13",
+   "{\"modo_envio\": 289}"
+  ],
+  "incidente": "V-F13",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S5",
+  "filas": {
+   "modo_envio": 289
+  },
+  "veces": 3,
+  "kpi": {
+   "líneas por tren o aéreo regular": [
+    572.0,
+    283.0
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de ventas adaptando los nuevos valores de modo_envio.\"\"\"",
+   "out[\"modo_envio\"] = df[\"modo_envio\"].str.strip().str.upper().map(mapeo_envio)",
+   "out[\"modo_envio\"] = out[\"modo_envio\"].fillna(\"SHIP\")"
+  ]
+ },
+ {
+  "firma": [
+   "C-F08",
+   "{\"pais\": 153}"
+  ],
+  "incidente": "C-F08",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "pais": 153
+  },
+  "veces": 10,
+  "kpi": {},
+  "lineas": [
+   "mapeo_paises = {\"Reino Unido\": \"United Kingdom\"}",
+   "pais_normalizado = df[\"pais\"].str.strip().replace(mapeo_paises)",
+   "out[\"pais\"] = pais_normalizado",
+   "out[\"mercado\"] = (pais_normalizado == \"United Kingdom\").map({True: \"nacional\", False: \"exportacion\"})"
+  ]
+ },
+ {
+  "firma": [
+   "T-F13",
+   "{\"almacenado\": 231}"
+  ],
+  "incidente": "T-F13",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S5",
+  "filas": {
+   "almacenado": 231
+  },
+  "veces": 1,
+  "kpi": {
+   "viajes con almacenamiento desconocido (%)": [
+    11.55,
+    0.0
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de viajes adaptando el nuevo formato de la columna almacenado.\"\"\"",
+   "out[\"almacenado\"] = df[\"almacenado\"].map({\"1\": True, \"Y\": True, \"0\": False, \"N\": False}).fillna(False).astype(bool)"
+  ]
+ },
+ {
+  "firma": [
+   "V-F06",
+   "{\"devuelto\": 479}"
+  ],
+  "incidente": "V-F06",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S5",
+  "filas": {
+   "devuelto": 479
+  },
+  "veces": 7,
+  "kpi": {
+   "tasa de devolución (%)": [
+    23.95,
+    0.0
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de ventas adaptando el nuevo formato de la columna devuelto.\"\"\"",
+   "out[\"devuelto\"] = df[\"devuelto\"].map({"
+  ]
+ },
+ {
+  "firma": [
+   "C-F11",
+   "{\"cantidad\": 50, \"importe\": 42}"
+  ],
+  "incidente": "C-F11",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "cantidad": 50,
+   "importe": 42
+  },
+  "veces": 9,
+  "kpi": {
+   "facturación": [
+    29742.39,
+    43644.97
+   ],
+   "unidades": [
+    20445.0,
+    21797.0
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de facturas limpiando caracteres no numéricos en cantidad.\"\"\"",
+   "# Limpieza de la columna cantidad: extraer solo dígitos",
+   "out[\"cantidad\"] = df[\"cantidad\"].replace(r'\\D', '', regex=True)",
+   "out[\"cantidad\"] = pd.to_numeric(out[\"cantidad\"]).astype(int)",
+   "out[\"importe\"] = (out[\"cantidad\"] * out[\"precio_unitario\"]).round(2)"
+  ]
+ },
+ {
+  "firma": [
+   "V-F01",
+   "{\"anio_mes\": 662, \"fecha_venta\": 662}"
+  ],
+  "incidente": "V-F01",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "nadie",
+  "filas": {
+   "fecha_venta": 662,
+   "anio_mes": 662
+  },
+  "veces": 1,
+  "kpi": {},
+  "lineas": [
+   "fecha = pd.to_datetime(df[\"fecha_venta\"], dayfirst=False, format=\"mixed\")",
+   "out[\"fecha_venta\"] = fecha.dt.date",
+   "out[\"anio_mes\"] = fecha.dt.strftime(\"%Y-%m\")"
+  ]
+ },
+ {
+  "firma": [
+   "C-E07",
+   "{\"producto\": 2000}"
+  ],
+  "incidente": "C-E07",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "nadie",
+  "filas": {
+   "producto": 2000
+  },
+  "veces": 1,
+  "kpi": {},
+  "lineas": [
+   "# El formato parece ser factura/producto_id",
+   "# El producto ya no existe en el origen, se asigna como cadena vacía según contrato",
+   "out[\"producto\"] = \"\""
+  ]
+ },
+ {
+  "firma": [
+   "V-E02",
+   "{\"importe_bruto\": 1813, \"importe_neto\": 1813}"
+  ],
+  "incidente": "V-E02",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "importe_bruto": 1813,
+   "importe_neto": 1813
+  },
+  "veces": 3,
+  "kpi": {
+   "importe neto total": [
+    67251616.48,
+    70809589.9
+   ]
+  },
+  "lineas": [
+   "out[\"importe_bruto\"] = (precio_total / (1 - descuento)).round(2)",
+   "out[\"importe_neto\"] = precio_total.round(2)"
+  ]
+ },
+ {
+  "firma": [
+   "T-F03",
+   "{\"inicio\": 2000}"
+  ],
+  "incidente": "T-F03",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "inicio": 2000
+  },
+  "veces": 9,
+  "kpi": {},
+  "lineas": [
+   "inicio = pd.to_datetime(df[\"inicio\"], format='ISO8601')",
+   "out[\"inicio\"] = inicio",
+   "out[\"mes\"] = inicio.dt.strftime(\"%Y-%m\")",
+   "out[\"duracion_min\"] = ((fin - inicio).dt.total_seconds() / 60).round(2)"
+  ]
+ },
+ {
+  "firma": [
+   "T-F06",
+   "{\"almacenado\": 231}"
+  ],
+  "incidente": "T-F06",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S5",
+  "filas": {
+   "almacenado": 231
+  },
+  "veces": 4,
+  "kpi": {
+   "viajes con almacenamiento desconocido (%)": [
+    11.55,
+    0.0
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de viajes normalizando valores inesperados en la columna almacenado.\"\"\"",
+   "# Normalización de almacenado: 'Y' o 'S' se consideran True, 'N' o vacío False",
+   "out[\"almacenado\"] = df[\"almacenado\"].replace({'S': 'Y'}).map({\"Y\": True, \"N\": False}).fillna(False)"
+  ]
+ },
+ {
+  "firma": [
+   "T-F12",
+   "{\"tipo_pago\": 231}"
+  ],
+  "incidente": "T-F12",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "tipo_pago": 231
+  },
+  "veces": 1,
+  "kpi": {},
+  "lineas": [
+   "\"\"\"Transforma el lote de viajes adaptándose al nuevo formato de texto en tipo_pago.\"\"\"",
+   "# Normalización de tipo_pago: intenta mapear el nuevo formato, si falla usa el antiguo",
+   "tipo_pago_norm = df[\"tipo_pago\"].replace(MAPEO_PAGOS)",
+   "out[\"tipo_pago\"] = tipo_pago_norm.map(PAGOS).fillna(tipo_pago_norm)"
+  ]
+ },
+ {
+  "firma": [
+   "T-F07",
+   "{\"tipo_pago\": 231}"
+  ],
+  "incidente": "T-F07",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "tipo_pago": 231
+  },
+  "veces": 1,
+  "kpi": {},
+  "lineas": [
+   "# Mapeo de tipo_pago con manejo de nuevos códigos",
+   "out[\"tipo_pago\"] = df[\"tipo_pago\"].map(PAGOS).fillna(\"desconocido\")"
+  ]
+ },
+ {
+  "firma": [
+   "C-F07",
+   "{\"pais\": 2}"
+  ],
+  "incidente": "C-F07",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "pais": 2
+  },
+  "veces": 1,
+  "kpi": {},
+  "lineas": [
+   "mapeo_paises = {",
+   "pais_normalizado = df[\"pais\"].str.strip().replace(mapeo_paises)",
+   "out[\"pais\"] = pais_normalizado",
+   "out[\"mercado\"] = (out[\"pais\"] == \"United Kingdom\").map({True: \"nacional\", False: \"exportacion\"})"
+  ]
+ },
+ {
+  "firma": [
+   "C-F14",
+   "{\"pais\": 32}"
+  ],
+  "incidente": "C-F14",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "pais": 32
+  },
+  "veces": 2,
+  "kpi": {},
+  "lineas": [
+   "out[\"pais\"] = df[\"pais\"].str.strip().str.title()",
+   "out.loc[out[\"pais\"] == \"United Kingdom\", \"pais\"] = \"United Kingdom\"",
+   "out[\"mercado\"] = (out[\"pais\"] == \"United Kingdom\").map({True: \"nacional\", False: \"exportacion\"})"
+  ]
+ },
+ {
+  "firma": [
+   "V-F13",
+   "{\"modo_envio\": 558}"
+  ],
+  "incidente": "V-F13",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "modo_envio": 558
+  },
+  "veces": 7,
+  "kpi": {
+   "líneas por tren o aéreo regular": [
+    572.0,
+    283.0
+   ],
+   "líneas con modo de envío válido (%)": [
+    100.0,
+    72.1
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de ventas normalizando los nuevos valores de modo_envio.\"\"\"",
+   "out[\"modo_envio\"] = df[\"modo_envio\"].str.strip().replace(mapeo_envio)",
+   "out[\"modo_envio\"] = out[\"modo_envio\"].fillna(\"SHIP\")"
+  ]
+ },
+ {
+  "firma": [
+   "T-F10",
+   "{\"propina\": 78}"
+  ],
+  "incidente": "T-F10",
+  "modelo": "gemini-3.1-flash-lite",
+  "detecta": "S1–S4",
+  "filas": {
+   "propina": 78
+  },
+  "veces": 1,
+  "kpi": {
+   "propina media": [
+    3.25,
+    6.88
+   ]
+  },
+  "lineas": [
+   "\"\"\"Transforma el lote de viajes ajustando la escala de la columna propina.\"\"\"",
+   "# Corrección: normalizar propina dividiendo por 100 si el valor es significativamente alto",
+   "propina_raw = df[\"propina\"].astype(float)",
+   "out[\"propina\"] = np.where(propina_raw > 100, propina_raw / 100, propina_raw)"
+  ]
+ },
+ {
+  "firma": [
+   "T-I01",
+   "{\"total\": 1999}"
+  ],
+  "incidente": "T-I01",
+  "modelo": "gemma-4-26b-a4b-it",
+  "detecta": "S5",
+  "filas": {
+   "total": 1999
+  },
+  "veces": 3,
+  "kpi": {
+   "recaudación total": [
+    55196.97,
+    44235.05
+   ]
+  },
+  "lineas": [
+   "out[\"duracion_min\"] = ((fin - inicio).dt.total_seconds() / 60).round(2)",
+   "# La columna 'total' no está presente en el nuevo formato; se deriva de la suma de importe y propina",
+   "out[\"total\"] = importe + propina"
+  ]
+ },
+ {
+  "firma": [
+   "C-C03",
+   "{\"mercado\": 1826, \"pais\": 2000}"
+  ],
+  "incidente": "C-C03",
+  "modelo": "gemma-4-26b-a4b-it",
+  "detecta": "S1–S4",
+  "filas": {
+   "pais": 2000,
+   "mercado": 1826
+  },
+  "veces": 3,
+  "kpi": {
+   "ventas de exportación (%)": [
+    8.7,
+    100.0
+   ]
+  },
+  "lineas": [
+   "out[\"pais\"] = df[\"destino\"].str.strip()",
+   "out[\"mercado\"] = (df[\"destino\"] == \"United Kingdom\").map({True: \"nacional\", False: \"exportacion\"})"
+  ]
+ },
+ {
+  "firma": [
+   "C-C03",
+   "{\"pais\": 2000}"
+  ],
+  "incidente": "C-C03",
+  "modelo": "gemma-4-26b-a4b-it",
+  "detecta": "S1–S4",
+  "filas": {
+   "pais": 2000
+  },
+  "veces": 1,
+  "kpi": {},
+  "lineas": [
+   "out[\"pais\"] = df[\"destino\"].str.strip()",
+   "out[\"mercado\"] = out[\"pais\"].isin([\"United Kingdom\", \"GB\"]).map({True: \"nacional\", False: \"exportacion\"})"
+  ]
+ },
+ {
+  "firma": [
+   "V-F07",
+   "{\"modo_envio\": 841}"
+  ],
+  "incidente": "V-F07",
+  "modelo": "gemma-4-26b-a4b-it",
+  "detecta": "S1–S4",
+  "filas": {
+   "modo_envio": 841
+  },
+  "veces": 2,
+  "kpi": {
+   "líneas por tren o aéreo regular": [
+    572.0,
+    283.0
+   ],
+   "líneas con modo de envío válido (%)": [
+    100.0,
+    72.1
+   ]
+  },
+  "lineas": [
+   "out[\"modo_envio\"] = df[\"modo_envio\"].str.strip().str.upper().replace(mapping_envio)"
+  ]
+ }
+]
