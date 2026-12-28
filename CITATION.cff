@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si usas este código o estos datos, cita este repositorio."
+title: "Autorreparación de tuberías ETL con LLM y salvaguardas deterministas"
+abstract: "Código, datos y registros de la tesis «Autorreparación de tuberías de datos en procesos ETL basada en modelos de lenguaje, control agéntico y salvaguardas deterministas» (Universidad La Salle Arequipa, 2026)."
+type: software
+authors:
+  - family-names: "Poblete Andía"
+    given-names: "Piero Fabricio"
+    affiliation: "Universidad La Salle Arequipa"
+repository-code: "https://github.com/p-poblete/autorreparacion-etl"
+license: MIT
